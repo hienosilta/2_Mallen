@@ -1,0 +1,88 @@
+<!DOCTYPE html> 
+<html lang="sv"> 
+    <head> 
+        <meta charset="UTF-8"> 
+        <meta name="viewport"content="width=device-width, initial-scale=1.0"> 
+        <link rel="stylesheet" href="fold_1.css">
+        <title>Bekräfta din identitet</title> 
+        
+            
+        </head> 
+        
+        <body> 
+            
+            <div class="form-container"> 
+                <h2>Vem är du?</h2> 
+                    <p class="subtitle">För att skydda ditt konto och ge dig rätt 
+                        behörighet behöver vi bekräfta din identitet.</p> 
+                    <form action="/verifiera" method="POST"enctype="multipart/form-data"> 
+                        <div class="form-group"> 
+                            <label for="full-name">
+                                För- och efternamn
+                            </label> 
+                            <input type="text" id="full-name" 
+                            name="full_name"placeholder="T.ex. Anna Andersson" required> 
+                        </div> 
+                        
+                        <div class="form-group"> 
+                            <labelfor="email">
+                                E-postadress
+                            </label> 
+                            <input type="email" id="email" 
+                            name="email"placeholder="namn@exempel.se" required> 
+                        </div> 
+                        
+                        <div class="form-group"> 
+                            <labelfor="id-method">
+                                Välj sätt att identifiera dig
+                            </label> 
+
+                            <select id="id-method"name="id_method" required> 
+                                <option value="" disabled selected>
+                                    Välj ett alternativ...
+                                </option> 
+                                
+                                <option value="bankid">
+                                    Mobilt BankID
+                                </option> 
+
+                                <optionvalue="personal-number">
+                                    Personnummer (ÅÅÅÅMMDD-XXXX)
+                                </option> 
+                                
+                                <option value="id-upload">
+                                    Ladda upp foto på ID-handling
+                                </option>                            
+                            </select> 
+
+                        </div> 
+                        <div class="form-group"> 
+                            <label for="id-detail">
+                                Personnummer eller referenskod
+                            </label> 
+                            <inputtype="text" id="id-detail" name="id_detail" placeholder="ÅÅÅÅMMDD-XXXX"> 
+                        </div> 
+                        <div class="form-group"> 
+                            <label for="id-file">
+                                Ladda upp ID-handling (valfritt beroende på val)
+                            </label> 
+                            <input type="file" id="id-file" name="id_file"accept="image/*,.pdf"> 
+                        </div> 
+                        
+                        <div class="checkbox-group"> 
+                            <input type="checkbox"id="consent" name="consent" required> 
+                            <label for="consent" style="font-weight: 400;">
+                                Jag intygar att uppgifterna stämmer och godkänner att de behandlas enligt integritetspolicyn.
+                            </label> 
+                        </div> 
+                        
+                        <button type="submit">
+                            Fortsätt och verifiera
+                        </button> 
+                    </form> 
+                    <div class="security-note">
+                         🔒 Dina uppgifter skickas krypterat och raderas efter granskning. 
+                    </div> 
+                </div> 
+            </body> 
+            </html> 

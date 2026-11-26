@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <link rel="stylesheet" href="alla.css">
+    <title>Lärprocessen</title>
+</head>
+
+<body>
+
+<div class="alla">
+    <button onclick="goToTrans()"><h5 translate="no">Gå vidare till 
+    Google Translste</h5></button>
+    <button onclick="goToW3Sc()"><h5 translate="no">W3Schools: Hur 
+     man gör</h5></button>
+    
+</div>
+
+    <div class="block">
+      <h6> Knapparna ovan ska finnas på den här 
+        seriens alla sidor </h6>
+    </div>
+
+    
+ 
+   
+<div id="besk">
+  <h1>Beskrivning</h1>
+  <h3>Syfte</h3>
+  <p class="svart"> Syftet med lärprocessen 
+  </p>
+
+  <h3>Regler</h3>
+    <p class="svart"> Reglerna ska vara tillåtande. <br>
+    
+  </div>
+
+<div class="container">
+
+    <header><h1>Lärprocessen</h1></header>
+
+
+    <nav>
+        <ul>
+          
+          <li><a href="https://github.com/bjorne/git-pa-svenska" target="_blank" rel="noopener noreferrer"> Git på svenska </a></li>
+
+            <li><a href="morgon.html" target="_blank" rel="noopener noreferrer">Morgonrutiner</a></li>
+            <br>
+            <a href="https://www.google.com/search?q=vilka+%C3%A4r+byggstenarna+i+objektorienterad+programmering&rlz=1C1AAOU_enES1237ES1237&oq=vilka+%C3%A4r+byggstenarna+i+objektorienterad+programmering&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCjM3MDA4ajBqMTWoAgiwAgHxBVCcOGouR-p_8QVQnDhqLkfqfw&sourceid=chrome&source=chrome.rb&ie=UTF-8">Vilka är byggstenarna i objektorienterad programmering</a>
+
+            <li><a href="http://localhost:5500/larp.html"target="_blank" rel="noopener noreferrer">Lärprocessen</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub nålnlagringen</a></li>
+        </ul>
+
+    </nav>
+  
+    <article>
+        
+         <p>Om du inte klickar dig vidare så kan du i stället nedan fördjupa 
+            dig i hur <br>  "GitHub Dashboard" fungerar och hur det kan 
+            användas. Du kan även integrera med VS Code. </p>
+
+        <h2>GitHub instrumentpanelen - repositories</h2>
+
+          <p><!--<img src="Top_respository.jpg">--> 
+            Det här är en bild som flyter till vänster om texten och den 
+            föreställer toppen av GitHubs repository som du kommer till 
+            när du loggar in med https://github.com/dashboard </p>
+
+            Du erbjuds att Sapa nytt arkiv och du kan också gå direkt till det arkiv
+            som du skapat tidigare och som du nu vill arbeta i.
+            <br><br>
+
+    </article>
+
+</div>
+
+   
+<dagens datum>
+  <p id="dagens-datum"></p>
+</dagens datum>
+
+<a href="https://www.google.com/search?q=vilka+%C3%A4r+byggstenarna+i+objektorienterad+programmering&rlz=1C1AAOU_enES1237ES1237&oq=vilka+%C3%A4r+byggstenarna+i+objektorienterad+programmering&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCjM3MDA4ajBqMTWoAgiwAgHxBVCcOGouR-p_8QVQnDhqLkfqfw&sourceid=chrome&source=chrome.rb&ie=UTF-8">Vilka är byggstenarna i objektorienterad programmering</a>
+              
+
+
+  <script src="script.js"></script>
+  <script src="script1.js"></script>
+   
+
+  <footer class="footer">
+      © 2026 Min enskilda firma. <br>
+      Alla rättigheter förbehållna.<br><br>
+  </footer> 
+  
+ 
+</body>
+</html>   

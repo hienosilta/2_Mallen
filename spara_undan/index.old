@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <link rel="stylesheet" href="alla.css">
+    <title>Anslagstavla</title>
+</head>
+
+<body>
+    <section>
+    <div class="ovan"> 
+        <div class="balla">
+            <button onclick="goToTrans()">Gå vidare till Google Translate</button>
+
+            <button onclick="goToW3Sc()">W3Schools: Hur 
+            man gör</button>
+        </div>
+
+        <div class="balla">
+            <h6> Knapparna ovan ska återfinnas på den här 
+            seriens alla sidor </h6>
+        </div>
+    </div>
+    </section>
+
+        
+    <section>
+        <div id="tre_kol"></div>
+        <div class="container">
+
+        <header><h1>Anslagstavla</h1></header>
+
+        <article>
+            <p id="dagens-datum"></p>            
+            
+             <h1>Skriv dagens eftertanke</h1>
+                <h6>Använd nedanstående ledande frågor.</h6>
+              
+                <h3>Var tydlig med vem du är. Börja med att skriva
+                    ditt namn och därefter din e-post adress. </h3> 
+                    <h3>Nedan kommer dina planer...</h3>
+
+                    <form action="/verifiera" method="POST"enctype="multipart/form-data">
+
+                        <div class="form">
+                            <div class="form-group"> 
+
+                                <ol>
+
+                                    <label for="full-name">
+                                        <li>För- och efternamn </li>
+                                    </label> 
+                                        <input type="text" id="f namn" 
+                                            name="full_name"placeholder="T.ex. Anna" required>
+                                        <input type="text" id="e namn" 
+                                            name="full_name"placeholder="T.ex. Andersson" required> 
+                                 
+                        
+                                    <labelfor="email">
+                                        <li>E-postadress</li>
+                                    </label> 
+                                        <input type="email" id="email" 
+                                            name="email"placeholder="namn@exempel.com" required> 
+                         
+
+                                                    
+
+                                    <label for="full-name">
+                                        <li>Mål & Delmål</li>
+                                    </label> 
+                                        <input type="text" id="full-name" 
+                                            name="full_name"placeholder="T.ex. Sälja citronsaft" required> 
+                                        <input type="text" id="delmal"
+                                            name="full_name"placeholder="T.ex. Plocka citroner" required>
+                                                                            
+
+                                    <label for="full-name">
+                                        <li> När ska det ske? </li>
+                                    </label> 
+                                        <input type="text" id="full-name" 
+                                            name="full_name"placeholder="T.ex. Nästa tisdag" required> 
+                                        <input type="text" id="delmal"
+                                            name="full_name"placeholder="T.ex. Plocka citroner, hela veckan" required>
+                                                                           
+
+                                    <label for="full-name">
+                                        <li>Var kan det genomföras? </li>
+                                    </label> 
+                                        <input type="text" id="full-name" 
+                                            name="full_name"placeholder="T.ex. Super mercado" required> 
+                                        <input type="text" id="delmal"
+                                            name="full_name"placeholder="T.ex. Börja i trädgården" required>
+                        
+                         
+
+                                    <label for="full-name">
+                                        <li> Hur ska det genomföras?</li> 
+                                    </label> 
+                                        <input type="text" id="full-name" 
+                                            name="full_name"placeholder="T.ex. Hårt arbete" required> 
+                                        <input type="text" id="delmal"
+                                            name="full_name"placeholder="T.ex. Börja nu" required>                
+                                </ol>
+                         
+                            </div>           
+                    </form> 
+                
+                             
+
+                        <div class="checkbox-group"> 
+                            <input type="checkbox"id="consent" name="consent" required> 
+
+                            <label for="consent" style="font-weight: 400;">
+                                Jag intygar att uppgifterna stämmer och godkänner att de behandlas enligt integritetspolicyn.
+                            </label> 
+                        </div> 
+                        
+                        <button type="submit">
+                            Fortsätt och verifiera
+                        </button> 
+
+                         <p>Skriv dina svar i rutan ovan, klicka sedan ENTER</p>                    
+
+                        
+</div>
+                        
+                        
+                      
+
+
+               
+                   
+                 
+            <ul>
+                <li><a href="skapa_ny_dag.html" target="_blank" rel="noopener noreferrer">Dagens arbets moment </a></li>
+                <li><a href="larp.html" target="_blank" rel="noopener noreferrer">Lärprocessen</a></li>
+                <li><a href="redovisning.html" target="_blank" rel="noopener noreferrer">Ekonomifunktion.....(Lösenordsskyddat Intranät)</a></li>
+                
+            </ul>
+        </article>
+
+        <nav>          
+              <p id="fraga"></p> 
+
+              <img src="IMG_3122.jpeg" alt="Bild på trädgårdsmästaren" class="avatar">      
+               
+        </nav> 
+            
+        
+    </div>       
+
+    </section>
+
+    <section>
+
+    <div id="registreringar-container" style="margin-top: 30px;">
+
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h2>Sparade registreringar</h2>
+                <button type="button" id="rensa-btn" style="padding: 6px 12px; cursor: pointer;">Rensa alla</button>
+            </div>
+
+        <table border="1" style="width: 100%; border-collapse: collapse; text-align: left;">
+            <thead>
+                <tr id="tabell-huvud" style="background-color: #f2f2f2;"></tr>
+        </thead>
+            <tbody id="tabell-kropp"></tbody>
+        </table>
+    </div>
+
+</section>
+
+
+    <section>
+        <div id="beskriv">
+            <h1>Beskrivning</h1>
+                <h3>Syfte</h3><br>
+                    <p class="svart"> Syftet med den här digitala anslagstavlan är 
+                    i förstaläget att hålla reda på vilka framsteg som görs beträffande
+                    mina egna kunskaper om användande av: VS Code, GitHub, PowerShell, 
+                    Databas- och Server hantering. <br><br>
+                    På något längre sikt vill jag knyta kompisar till min GitHub Top 
+                    repositories och Dashboard. Men först måste jag lära mig 
+                    att hantera utrustningen.</p>
+
+                <br><h3>Regler</h3><br>
+                    <p class="svart"> Reglerna ska vara tillåtande. <br><br>
+                        
+                        Tanken är att arbeta i foldern "2_Mallen" på egna datorn och 
+                        att synka till ett offentlig förråd i molnet 
+                        hos GitHub.<br><br>
+
+                    Utöver länk till "Dokumentera dagens arbetsmoment" ska denna
+                    anslagstavla erbjuda smidig länkning till "Redovisningsfrågor" som
+                    hanteras i en helt annan folder på egna datorn och som synkas 
+                    med ett helt annat förråd hos GitHub. Ett förråd som 
+                    är privat och där endast inbjudna får tillträde. <br><br>
+                    Ett sidhuvud har skapats, två kolumner/rutor och en sidfot. 
+                    På mindre skärmar hamnar kolumnerna ovanpå varandra. 
+                    Ändra storlek på webbläsarfönstret för att se den responsiva effekten.</p>
+        </div>
+    </section>
+
+   
+
+
+        <script src="script.js"></script>
+        <script src="tiden.js"></script>
+        <script src="chack.js"></script>
+        <!-- <script src="script1.js"></script> -->
+        
+   
+
+        <footer class="footer">
+            © 2026 Min enskilda firma. <br>
+            Alla rättigheter förbehållna.<br><br>
+        </footer> 
+    
+
+    <div class="object_2"> 
+
+        <p id="demo"></p>
+   
+        <div class="object_3">
+        <p id="object_3"></p>
+
+    </div>
+
+    </div> 
+  
+  
+ 
+</body>
+</html>   

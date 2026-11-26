@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title>Testa localStorage</title>
+	<meta name="generator" content="LibreOffice 26.2.7.3 (Windows)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="2026-11-19T10:20:43.662271400"/>
+	<meta name="" content=""/>
+</head>
+<body lang="sv-SE" dir="ltr"><h3>Skriv en anteckning</h3>
+<p>Spara Rensa</p>
+<p><br/>
+<br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;<font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;form</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">action</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;/verifiera&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">method</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;POST&quot;</span></font></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">enctype</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;multipart/form-data&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;div</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">class</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;form&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;div</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">class</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;form-group&quot;&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;ol&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;label</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">for</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;full-name&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;li&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">För-
+och efternamn </span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/li&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/label&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;f_namn&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;fornamn&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Aina&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;e_namn&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;efternamn&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Margitsson&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; </span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;label</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">for</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;email&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;li&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">E-postadress</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/li&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/label&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;email&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;email&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;email&quot;</span></font></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;namn@exempel.com&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;label</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">for</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;mål&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;li&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">Mål
+&amp; Delmål</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/li&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/label&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;mål&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;mål&quot;</span></font></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Sälja citronsaft&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;delmål&quot;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;delmål&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Plocka citroner&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;label</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">for</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;när&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;li&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+När ska det ske? </span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/li&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/label&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;när&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;när&quot;</span></font></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Nästa tisdag&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;närtid&quot;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;närtid&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Plocka citroner, hela veckan&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;label</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">for</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;var&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;li&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">Var
+kan det genomföras? </span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/li&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/label&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;var&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;var&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Super mercado&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;nära&quot;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;nära&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">placeholder</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;T.ex.
+Börja i trädgården&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; </span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;</span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;label</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">for</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;hur&quot;&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;li&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+Hur ska det genomföras?</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/li&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/label&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;input</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">type</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;text&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">id</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;hur&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; <font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">name</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">=</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;hur&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">T.ex.</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">Hårt</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">arbete</span></font></font></font><font color="#b5200d"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&quot;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font><font color="#264f78"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">required</span></font></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+</span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/ol&gt;</span></font></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;</span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; <font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/div&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span></font></font></span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;</span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; </span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span></font>
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;<font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;p&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">Skriv
+dina svar i rutan ovan, klicka sedan ENTER</span></font></font><font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/p&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></font></font></span></font></p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><br/>
+
+</p>
+<p style="line-height: 0.64cm; margin-bottom: 0cm"><font color="#292929"><span style="background: #ffffff">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<font color="#0f4a85"><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">&lt;/form&gt;</span></font></font></font><font face="Consolas, Courier New, monospace"><font size="4" style="font-size: 13pt"><span style="font-weight: normal">
+&nbsp; </span></font></font></span></font>
+</p>
+<p><br/>
+<br/>
+
+</p>
+</body>
+</html>

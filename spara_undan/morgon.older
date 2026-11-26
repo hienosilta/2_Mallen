@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <link rel="stylesheet" href="alla.css">
+    <title>Morgonrutiner</title>
+</head>
+
+<body>
+    <section>
+    <object_1>  
+        <div class="balla">
+            <button onclick="goToTrans()">Gå vidare till Google Translate</button>
+
+            <button onclick="goToW3Sc()">W3Schools: Hur 
+            man gör</button>
+        </div>
+
+        <div class="balla">
+            <h6> Knapparna ovan ska återfinnas på den här 
+            seriens alla sidor </h6>
+        </div>
+    <object_1>
+    </section>
+        
+    <section>
+        <div id="tre_kol"></div>
+        <div class="container">
+
+        <header><h1>Morgonrutiner</h1></header>
+
+        <article>
+            <h2>Smör- och bröd rutiner</h2>
+                 
+        </article>
+            
+        <nav>
+            <ul>
+                <li><a href="index.html" target="_blank" rel="noopener noreferrer">Tillbaka till Anslagstavlan</a></li>
+                <li><a href="inGit.html" target="_blank" rel="noopener noreferrer">Spara på GitHub</a></li>
+                <li><a href="#"_blank" rel="noopener noreferrer">Viktigaste Git-kommandon</a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub Molnet</a></li>
+            </ul>
+        </nav>
+  
+        </div>
+
+    </section>
+
+    <section>
+        <div id="beskriv">
+            <h1>Beskrivning</h1>
+                <h3>Syfte</h3>
+                    <p class="svart"> Syftet med den här </p>
+
+                <h3>Regler</h3>
+                    <p class="svart"> Reglerna ska vara tillåtande. <br><br>
+                    </p>
+        </div>
+    </section>
+
+
+
+        <script src="script.js"></script>
+        <script src="script1.js"></script>
+   
+
+        <footer class="footer">
+            © 2026 Min enskilda firma. <br>
+            Alla rättigheter förbehållna.<br><br>
+        </footer> 
+    
+
+    <object_2> 
+
+        <p id="demo"></p>
+   
+        <object_3>
+        <p id="object_3"></p>
+        </object_3>
+
+    </object_2> 
+  
+  
+ 
+</body>
+</html>   

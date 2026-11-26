@@ -1,0 +1,106 @@
+            body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+            background-color: #f4f6f9; display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+            margin: 0; 
+            padding: 20px; 
+            color: #1f2937; 
+            } 
+            
+            .form-container { 
+                background-color: #ffffff; 
+                padding: 32px; 
+                border-radius: 12px; 
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+                max-width: 440px; width: 100%; 
+                } 
+                
+            h2 { margin-top: 0; 
+                margin-bottom: 8px; 
+                font-size: 1.5rem; 
+                color: #111827; 
+                } 
+
+            h3  {
+                margin: 40px;
+                border: #1d4ed8 solid 5px;
+            }
+                
+            p.subtitle { 
+                margin-top: 0; 
+                margin-bottom: 24px; 
+                font-size: 0.95rem; 
+                color: #4b5563; 
+                line-height: 1.5; 
+                } 
+                
+            .form-group { 
+                margin-bottom: 18px; 
+                background: white;
+                } 
+                
+            label { 
+                display: block; 
+                font-weight: 600; 
+                margin-bottom: 6px; 
+                font-size: 0.9rem; 
+                } 
+                
+            input[type="text"], input[type="email"], select, input[type="file"] { 
+                
+                width: 100%; 
+                padding: 10px 12px; 
+                border: 1px solid #d1d5db; 
+                border-radius: 6px; 
+                font-size: 1rem; 
+                box-sizing: border-box; 
+                transition: border-color 0.2s; 
+                } 
+                
+            input:focus, select:focus { 
+                outline: none; 
+                border-color: #2563eb; 
+                box-shadow: 0 0 03px rgba(37, 99, 235, 0.15); 
+                } 
+                
+            .checkbox-group { 
+                display: flex; 
+                align-items: flex-start; 
+                gap: 10px; 
+                margin-bottom: 24px; 
+                font-size: 0.85rem; 
+                color: #4b5563; 
+                } 
+                
+            .checkbox-group input[type="checkbox"] { 
+                margin-top: 3px; 
+                } 
+
+
+            button { 
+                width: 100%; 
+                background-color: #2563eb; 
+                color: #ffffff; 
+                border: none; 
+                padding: 12px; 
+                font-size: 1rem; 
+                font-weight: 600; 
+                border-radius: 6px; 
+                cursor: pointer; 
+                transition: background-color 0.2s;
+                } 
+                
+            button:hover { 
+                background-color: #1d4ed8;
+                } 
+                
+            .security-note { 
+                margin-top: 16px; 
+                text-align: center; 
+                font-size: 0.8rem; 
+                color: #6b7280; 
+                } 
+                
+            

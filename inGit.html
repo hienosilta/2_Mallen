@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>Spara på GitHub</h1>
+
+        <p>Hur sparar jag kod från VS Code till GitHub?</p>
+
+        <p>För att spara ditt projekt från Visual Studio Code 
+            till GitHub kan duanvänd antingen det inbyggda VS 
+            Code-gränssnittet (enklast) eller terminalen.</p>
+
+        <h2>Metod 1: Det enkla sättet (med VS-kodgränssnittet)</h2>
+
+        <p>Du behöver inte skapa ett repository manuellt på GitHub 
+            först; VS Code kan hantera allt åt dig.</p>
+        
+        <p>1. Öppna din projektmapp i VS Code. </p>
+
+        <p>2. Klicka på ikonen för källkontroll i den vänstra 
+            sidofältet (eller tryck på Ctrl + Shift + G). </p>
+
+        <p translate="no">3. Klicka på (the blue button) den blå knappen Publicera till GitHub . </p>
+
+        <p>4. Om du uppmanas att göra det, logga in på ditt GitHub-konto och 
+            auktorisera VS Code. </p>
+
+        <p>5. Välj om du vill skapa ett Offentligt eller Privat arkiv. </p>
+
+        <p>6. Markera de filer du vill inkludera och klicka på OK . VS Code skapar automatiskt 
+            arkivet och laddar upp dina filer. </p>
+
+        <h2>Metod 2: Terminalmetoden (med Git-kommandon)</h2>
+
+        <p>Om du föredrar att använda kommandoraden, se till att 
+            du har Git installerat på din dator. </p>
+
+        <h3>Alternativ 1: Skapa ett arkiv på GitHub</h3>
+
+        <p>1. Gå till GitHub och logga in.  </p>
+
+        <p>2. Klicka på + -ikonen i det övre högra hörnet 
+            och välj Nytt arkiv . </p>
+
+        <p translate="no">3. Namnge ditt repository och klicka på Skapa repository 
+            (lämna alternativen "Initiera detta repository med" 
+            avmarkerade). </p>
+
+        <p>4. Kopiera HTTPS-URL:en för ditt nya arkiv (den ser ut som https://github.com). 
+
+        <h3>Alternativ 2: Kör kommandon i VS-Code</h3>
+
+        <p>Öppna den integrerade terminalen i VS Code (`Ctrl + `` eller Visa > Terminal ) 
+            och kör dessa kommandon i ordning:</p>
+
+        
+
+        <p>- Bash</p>
+
+        <h5># 1. Initialize Git in your project folder</h5>
+        <h5>- git init</h5>
+
+        <h5># 2. Förbered alla dina projektfiler</h5>
+        <h5 translate="no">- git add</h5>
+
+        <h5># 3. Commit your files with a message</h5>
+        <h5 translate="no">  - git commit -m "First commit"</h5>
+
+        <h5># 4. Rename your main branch to "main" (GitHub's default)</h5>
+        <h5 translate="no">- git branch -M main</h5>
+
+        <h5># 5. Link your local project to your GitHub repository 
+            (Paste your copied URL)</h5>
+         <h5 translate="no"> - git remote add origin https://github.com</h5>
+
+        <h5># 6. Push your code to GitHub</h5>
+        <h5>- git push -u origin main</h5>
+        <h5>Använd koden med försiktighet.</h5>
+        <h5>(Obs: Om det är första gången kommer 
+            ett popup-fönster att be dig logga in 
+            på GitHub för att autentisera 
+            push-inlämningen.) </h5>
+
+        <h3>Hur man sparar framtida uppdateringar</h3>
+
+        <h5>När ditt projekt väl är länkat är det en repetitiv process i tre steg att spara 
+            framtida ändringar:</h5>
+
+        <h5>Använda gränssnittet: Gå till fliken 
+            Källkontroll , skriv ett meddelande 
+            i textrutan, klicka på Commit och 
+            klicka sedan på Synkronisera ändringar 
+            (eller Push ).</h5>
+
+        <h4>Använda terminalen: Kör dessa tre rader när du vill 
+            uppdatera GitHub: </h4>
+
+        <h5>- bash</h5>
+        <h5>- git add .</h5>
+        <h5>punkten i komandot ovan är viktig</h5>
+
+        <h5>- git commit -m "Describe your updates 
+            here"</h5>
+
+        <h5>- git push</h5>
+
+            <script src="../script.js"></script>
+            <script src="../script1.js"></script>
+            
+
+
+</body>
+</html>   

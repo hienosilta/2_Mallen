@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <link rel="stylesheet" href="alla.css">
+    <title>Morgonrutin</title>
+</head>
+
+<body>
+
+  <div class="alla">
+  <button onclick="goToTrans()"><h5 translate="no">Gå vidare till 
+    Google Translste</h5></button>
+    <button onclick="goToW3Sc()"><h5 translate="no">W3Schools: Hur 
+    man gör</h5></button>
+    
+ </div>
+
+    <div class="block">
+      <h6> Knapparna ovan ska finnas på den här 
+        seriens alla sidor </h6>
+    </div>
+
+
+
+<div class="container">
+
+    <header><h1>Morgonrutin</h1></header>
+
+
+    <nav>
+        <ul>
+            <li><a href="morgon.html" target="_blank" rel="noopener noreferrer">Morgonrutiner</a></li>
+            <li><a href="#">Paris</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub målnlagringen</a></li>
+        </ul>
+
+    </nav>
+  
+    <article>
+        <h2>Morgonrutiner</h2>
+        <p> Vad som ska ingå i Morgonrutiner kommer att få växa fram. <br>
+          Filer som har nyskapats, ändrats eller tagits bort ska uppdateras mot målnet.
+          Vad som händer ska dokumenteras och i förstaläget betyder det att
+          skriva dagbok.<br>
+          Om inte genast så i närtid ska en automatrutin utarbetas. <br>
+          
+         </article>
+
+</div>
+
+<nav>
+  <a href="morgon_sid_2.html" target="_blank" rel="noopener noreferrer">Forts på nästa sida</a><br>
+  <a href="http://localhost:5500/index.html" target="_blank" rel="noopener noreferrer">Tillbaka till anslagstavla</a>
+  <a href="http://localhost:5500/index.html" target="_blank" rel="noopener noreferrer">Tillbaka till anslagstavla</a>
+</nav>
+
+<br>
+
+<section>
+
+  <h1> Viktiga kommandon för att behärska GitHub </h1>
+
+  <p>För att behärska GitHub (och verktyget Git som det 
+    bygger på) behöver du ha koll på ett antal 
+    grundläggande och även några avancerade kommandon.
+    Jag använder VS Code, för den lokala versionshanteringen 
+    på datorn, så redan här möts vi av tvetydighet som inte
+    är något att hänga upp sig på. <br>  <br>
+    GitHub är plattformen i molnet där koden 
+    sparas och hanteras eller delas.  <br><br>    
+    Givetvis skulle också programet Git kunna användas
+    användas lokalt, men jag har valt att beskriva 
+    VS Code som lokal versionshanterare. Det känns mera 
+    naturligt, då det programet används i många andra sammanhang.                             
+    <br> <br>
+
+    På nästa sida visar jag de absolut viktigaste 
+    kommandona, uppdelade efter arbetsflöde:</p>
+
+</section>
+
+
+
+</main>
+
+ 
+  
+
+
+  <script src="script.js"></script>
+  <script src="script1.js"></script>
+   
+
+  <footer>
+
+© 2026 Min enskilda firma. <br>
+ Alla rättigheter förbehållna.<br><br>
+<br>
+  </footer> 
+  
+ 
+</body>
+</html>   

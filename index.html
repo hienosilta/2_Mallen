@@ -1,63 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   
-    <link rel="stylesheet" href="style1.css">
-
-    <title>Morgonrutin</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <link rel="stylesheet" href="alla.css">
+    <title>Anslagstavla</title>
 </head>
 
-
-
 <body>
-<main>
-  <header>
-    <button onclick="goToTrans()"><h5 translate="no">Gå vidare till 
-    Google Translste</h5></button>
+    <section>
+    <div class="ovan"> 
+        <div class="balla">
+            <button onclick="goToTrans()">Gå vidare till Google Translate</button>
 
-    <button onclick="goTo#()"><h5 translate="no"></h5></button>
+            <button onclick="goToW3Sc()">W3Schools: Hur 
+            man gör</button>
+        </div>
 
-    <button onclick="goToW3Sc()"><h5 translate="no">W3Schools: Hur 
-    man gör</h5></button>
-    
-    <div class="ex1"><h1 translate="no">Anslagstavla</h1></div>
+        <div class="balla">
+            <h6> Knapparna ovan ska återfinnas på den här 
+            seriens alla sidor </h6>
+        </div>
+    </div>
+    </section>
 
-</header>
-
-<nav>
-    <a href="morgon.html" target="_blank" rel="noopener noreferrer">Forts till Morgonrutiner</a><br>
-  
-</nav>
-
-<br>
-
-<section>
-
-  
-
-</section>
-
-<a href="morgon.html" target="_blank" rel="noopener noreferrer">Forts på nästa sida</a><br><br><br><br>
-
-</main>
-
- 
-  
-
-
-  <script src="script.js"></script>
-  <script src="script1.js"></script>
+        
    
+        
+        <div class="container">
 
-  <footer>
+            <header><h1>Anslagstavla</h1></header>
 
-© 2026 Min enskilda firma. <br>
- Alla rättigheter förbehållna.<br><br>
-<br>
-  </footer> 
-  
- 
+
+            <nav>
+                <p id="fraga"></p> 
+
+                <img src="IMG_3122.jpeg" alt="Bild på trädgårdsmästaren" class="avatar"> 
+
+            </nav>
+
+            
+
+            <article>
+
+                <p id="dagens-datum"></p> 
+
+                <div class="valkommen">
+                        <p>Välkommen Örjan Vig</p>
+                </div>
+            
+                <h2>Skriv dagens eftertanke</h2>
+                <h3>Använd nedanstående ledande frågor.</h3>
+              
+                <h3>Var tydlig med vem du är. Börja med att skriva
+                    ditt namn och därefter din e-post adress, varefter
+                    du sparar uppgifterna. </h3> 
+                 
+                <div id="area">
+                    
+
+                    <form id="registrering">
+
+                        <input type="text" id="f_namn" placeholder="Förnamn">
+                        <input type="text" id="e_namn" placeholder="Efternamn">
+                        <input type="text" id="e_mail" placeholder="Email">
+ 
+                        <button type="submit">Spara</button>
+                    </form>
+
+
+
+
+
+                    
+
+                    <h3>Nedan utvecklas sedan dina planer...</h3>
+
+                </div>
+
+                <h2>Min anteckning</h2>
+                <textarea id="minText" rows="5" cols="40" placeholder="Skriv något här...">
+
+                </textarea>
+  <br>
+  <button id="sparaKnapp">Spara text</button>
+  <button id="rensaKnapp">Rensa</button>
+
+
+  <p id="visning"></p>
+
+   
+            </article>
+        </div>
+
+        <section>
+        <div id="beskriv">
+            <h2>Beskrivning</h2>
+                <h3>Syfte</h3><br>
+                    <p class="svart"> Syftet med den här digitala anslagstavlan är 
+                    i förstaläget att hålla reda på vilka framsteg som görs beträffande
+                    mina egna kunskaper om användande av: VS Code, JavaScript programmering,
+                    PowerShell, GitHub, LocalStorage, Databas- och Server hantering. <br><br>
+                    På något längre sikt vill jag knyta kompisar till min 
+                    <a href="https://github.com/hienosilta/hienosilta" target="_blank" 
+                    rel="noopener noreferrer"> GitHub Top repositories och Dashboard.</a>
+                                     
+                                        
+                                     
+                    Men först måste jag lära mig att hantera all utrustning. Där även                
+                                    <button class="a" onclick="goToIphone()">
+                                        kvalificerat användande av min Iphone",
+                                     </button>
+                    är en del som måste förbättras.</p>
+
+                <br><h3>Regler</h3><br>
+                    <p class="svart"> Reglerna ska vara tillåtande. <br><br>
+                        
+                        Tanken är att arbeta i foldern "2_Mallen" på egna datorn och 
+                        att synka till ett offentlig förråd i molnet 
+                        hos GitHub.<br><br>
+
+                    Utöver länk till <button class="a" onclick="goToDagens()">
+                                        "Dagens arbetsmoment"
+                                     </button> 
+                    ska denna anslagstavla erbjuda smidig länkning till 
+                                     <button class="a" onclick="goToMoral()">
+                                        En uppsättning moralfrågor,
+                                     </button>
+                    GitHub, 
+
+                                     <button class="a" onclick="goToLearn()">
+                                        Lärprocessen,
+                                     </button>
+                    
+                    och 
+
+                                     <button class="a" onclick="goToEkonomi()">
+                                        "Ekonomifrågor",
+                                     </button>
+                    
+                    
+                    som sedan hanteras i en helt annan folder på egna 
+                    datorn och som synkas med ett helt annat förråd hos 
+                    nämnda GitHub. Ett förråd som är privat 
+                    och där endast inbjudna får tillträde. <br><br>
+
+                    Ett sidhuvud har skapats, två kolumner/rutor och en sidfot. 
+                    På mindre skärmar hamnar kolumnerna ovanpå varandra. 
+                    Ändra storlek på webbläsarfönstret för att se den 
+                    responsiva effekten.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        Sidfot - 
+            © 2026 Min enskilda firma. <br>
+            Alla rättigheter förbehållna.<br><br>
+        </footer> 
+
+        <script src="iscr.js"></script>
+        <script src="script.js"></script>
+        <script src="tiden.js"></script>
+        <script src="chack.js"></script>
+        <script src="script1.js"></script>
+
 </body>
-</html>   
+
+</html>
