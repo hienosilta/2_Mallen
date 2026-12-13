@@ -2,63 +2,55 @@
 <html lang="sv">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
-    <link rel="stylesheet" href="alla.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Anslagstavla</title>
 </head>
-
 <body>
-    <section>
-    <div class="ovan"> 
-        <div class="balla">
-            <button onclick="goToTrans()">Gå vidare till Google Translate</button>
 
-            <button onclick="goToW3Sc()">W3Schools: Hur 
-            man gör</button>
-        </div>
+<section class="huvud">
+     <h6> Det här sidhuvudet ska återfinnas på den här seriens alla sidor.</h6>
+    <div class="container">
+        <div><button onclick="goToTrans()">Gå vidare till Google Translate</button></div>
+        <div><img class="logga" src="2_designer.png" alt="Ljusa loggan"></div>
+        <div><button onclick="goToW3Sc()">W3Schools: Hur man gör</button></div>
+    </div>      
+</section>
 
-        <div class="balla">
-            <h6> Knapparna ovan ska återfinnas på den här 
-            seriens alla sidor </h6>
-        </div>
-    </div>
-    </section>
+<header class="main-header">
+        <h1>Anslagstavla</h1>
 
-        
-   
-        
-        <div class="container">
-
-            <header><h1>Anslagstavla</h1></header>
+        <p id="dagens-datum"></p> 
+ 
+</header>
 
 
-            <nav>
-                <p id="fraga"></p> 
+    <main>
+      <div id="column1">
+        <p id="fraga"></p> 
+           <img src="IMG_3122.jpeg" alt="Bild på trädgårdsmästaren" class="avatar"> 
+          
+           <a href="morgon.html" target="_blank" 
+           rel="noopener noreferrer">Morgonrutiner</a><br>
+           <a href="larp.html" target="_blank" 
+           rel="noopener noreferrer">Lärprocessen</a><br>
+           <a href="https://www.bing.com/search?q=w3+validering&cvid=7f8f5ba4134b475f957b6d9fb8f676c7&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCTE3NTg2ajBqOagCALACAA&FORM=ANAB01&PC=HCTS" target="_blank" rel="noopener noreferrer">Validering</a>
+      </div>
 
-                <img src="IMG_3122.jpeg" alt="Bild på trädgårdsmästaren" class="avatar"> 
+    
+      <div id="column2">
+         <h2>Skriv dagens eftertanke</h2>
 
-            </nav>
-
-            
-
-            <article>
-
-                <p id="dagens-datum"></p> 
-
-                <div class="valkommen">
-                        <p>Välkommen Örjan Vig</p>
-                </div>
-            
-                <h2>Skriv dagens eftertanke</h2>
                 <h3>Använd nedanstående ledande frågor.</h3>
               
-                <h3>Var tydlig med vem du är. Börja med att skriva
+                <h4>Var tydlig med vem du är. Börja med att skriva
                     ditt namn och därefter din e-post adress, varefter
-                    du sparar uppgifterna. </h3> 
-                 
-                <div id="area">
-                    
+                    du sparar uppgifterna. </h4> 
 
+      </div>
+    </main>
+
+    <div id="area">                
                     <form id="registrering">
 
                         <input type="text" id="f_namn" placeholder="Förnamn">
@@ -67,18 +59,13 @@
  
                         <button type="submit">Spara</button>
                     </form>
-
-
-
-
-
-                    
+             
 
                     <h3>Nedan utvecklas sedan dina planer...</h3>
 
                 </div>
 
-                <h2>Min anteckning</h2>
+                  <h2>Min anteckning</h2>
                 <textarea id="minText" rows="5" cols="40" placeholder="Skriv något här...">
 
                 </textarea>
@@ -89,13 +76,15 @@
 
   <p id="visning"></p>
 
-   
-            </article>
-        </div>
+<div>
 
-        <section>
+
+
+
+
+      <section class="main-section">
         <div id="beskriv">
-            <h2>Beskrivning</h2>
+            <h2 class="main-beskrivning">Beskrivning</h2>
                 <h3>Syfte</h3><br>
                     <p class="svart"> Syftet med den här digitala anslagstavlan är 
                     i förstaläget att hålla reda på vilka framsteg som görs beträffande
@@ -152,18 +141,44 @@
         </div>
     </section>
 
-    <footer class="footer">
-        Sidfot - 
-            © 2026 Min enskilda firma. <br>
-            Alla rättigheter förbehållna.<br><br>
-        </footer> 
 
-        <script src="iscr.js"></script>
-        <script src="script.js"></script>
-        <script src="tiden.js"></script>
-        <script src="chack.js"></script>
-        <script src="script1.js"></script>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+<script src="tiden.js"></script>
+
+    
 </body>
-
 </html>

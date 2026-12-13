@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>NAMN</h2>
+
+    <p>git - den dumma innehållsspåraren</p>
+
+    <h2>SAMMANFATTNING</h2>
+
+    <p>
+git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+    [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+    [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+    [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+    [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+    <command> [<args>]  </p>
+
+
+    <h2>BESKRIVNING</h2>
+
+    <p>Git är ett snabbt, skalbart, distribuerat revisionshanteringssystem 
+med en ovanligt omfattande kommandouppsättning som ger både åtgärder 
+på hög nivå och full åtkomst till interna delar.
+
+Se gittutorial[7] för att komma igång, se sedan giteveryday[7] för 
+
+en användbar minimiuppsättning av Kommandon. Git användarhandbok 
+har mer information Fördjupad introduktion.
+
+När du behärskar de grundläggande begreppen kan du komma tillbaka 
+till detta för att lära dig vilka kommandon Git erbjuder. Du kan 
+lära dig mer om individuella Git-kommandon med "git help command". 
+Manualsidan gitcli[7] ger dig en översikt över kommandoradssyntaxen.
+
+</p>
+
+<h4>En formaterad och hyperlänkad kopia av den senaste Git-dokumentationen 
+kan ses på <br>
+<a href="https://git.github.io/htmldocs/giteveryday.html">fhjk</a>
+<a href="https://git.github.io/htmldocs/git.html ">git(1) Manual Page</a>eller https://git-scm.com/docs.
+</h4>
+
+
+<h2>ALTERNATIV</h2>
+
+
+
+
+
+-v
+--version
+Skriver ut Git-svitversionen som git-programmet kom från.
+
+Denna flagga konverteras internt till git-version ... och accepterar Samma flaggor som kommandot git-version[1]. Om --help är också givet, har det företräde över --version.
+
+-h
+--Hjälp
+Skriver ut synopsis och en lista över de mest använda Kommandon. Om flaggan --all eller -a ges kommer alla att Tillgängliga kommandon skrivs ut. Om ett Git-kommando heter detta kommer att visa manualsidan för det kommandot.
+
+Det finns även andra alternativ för att styra hur manualsidan ska se ut Visas. Se git-help[1] för mer information, eftersom git --help ... konverteras internt till git help ....
+
+-C <sökväg>
+Kör som om git startades i <path> i stället för den aktuella fungerande katalog. När flera -C-optioner ges, kommer varje efterföljande icke-absolut -C <sökväg> tolkas i förhållande till den föregående -C <sökvägen>. Om <sökväg> finns men är tom, t.ex. -C "", kommer Den aktuella arbetskatalogen lämnas oförändrad.
+
+Flaggan påverkar flaggor som förväntar sig sökvägsnamn som --git-dir och --work-tree på så sätt att deras tolkningar av sökvägsnamnen skulle vara göras i förhållande till arbetskatalogen som orsakas av flaggan -C. För Exempel Följande anrop är likvärdiga:
+
+git --git-dir=a.git --work-tree=b -C c status
+git --git-dir=c/a.git --work-tree=c/b status
+-c <namn>=<värde>
+Skicka en konfigurationsparameter till kommandot. Värdet ges kommer att åsidosätta värden från konfigurationsfiler. <name> förväntas i samma format som listas av git config (undernycklar separerade med punkter).
+
+Observera att det är tillåtet att utelämna = i git -c foo.bar ... och sätter foo.bar till det booleska sanna värdet (precis som [foo]bar skulle göra i en konfigurationsfil). Inkludera lika med men med ett tomt värde (som git -c foo.bar= ...) ställer in foo.bar till den tomma strängen som git config --type=bool kommer att konvertera till false.
+
+--config-env=<namn>=<envvar>
+Som -c <name>=<value>, ge konfigurationsvariabeln <name> ett värde, där <envvar> är namnet på en miljövariabel som värdet ska hämtas från. Till skillnad från -c finns det ingen genväg för att direkt sätta värdet till en tom sträng måste i stället själva miljövariabeln vara Ställ in på den tomma strängen. Det är ett fel om <envvar> inte finns i miljön. <envvar> får inte innehålla ett likhetstecken För att undvika tvetydighet med <namn> som innehåller ett.
+
+Detta är användbart för fall där du vill passera övergående konfigurationsalternativ till git, men gör det på operativsystem där andra processer kanske kan läsa din kommandorad (t.ex. /proc/self/cmdline), men inte din miljö (t.ex. /proc/self/environ). Det beteendet är standard på Linux, men kanske inte finns på ditt system.
+
+Observera att detta kan lägga till säkerhet för variabler som http.extraHeader där den känsliga informationen är en del av Värdet, men inte t.ex. URL.<base>.insteadOf där Känslig information kan vara en del av nyckeln.
+
+--exec-sökväg[=<sökväg>]
+Sökväg till den plats där dina grundläggande Git-program är installerade. Detta kan också styras genom att ställa in GIT_EXEC_PATH miljövariabeln. Om ingen sökväg anges kommer git att skriva ut den aktuella inställningen och avsluta sedan.
+
+--html-sökväg
+Skriv ut sökvägen, utan avslutande snedstreck, där Gits HTML dokumentationen har installerats och avslutas.
+
+--man- sökväg
+Skriv ut manualen (se man(1)) för manualsidorna för den här versionen av Git och avsluta.
+
+--info-sökväg
+Skriv ut sökvägen där info-filerna som dokumenterar detta version av Git installeras och avslutas.
+
+-p
+--paginera
+Rör all utmatning till mindre (eller om den är inställd, $PAGER) om standard Utdata är en terminal. Detta åsidosätter personsökaren.<cmd> konfigurationsalternativ (se avsnittet "Konfigurationsmekanism" nedan).
+
+-P
+--ingen-personsökare
+Skicka inte Git-utdata till en personsökare.
+
+--git-dir=<sökväg>
+Ange sökvägen till lagringsplatsen (".git"-katalogen). Detta kan också vara Styrs genom att ställa in GIT_DIR miljövariabeln. Det kan vara En absolut sökväg eller relativ sökväg till den aktuella arbetskatalogen.
+
+Ange platsen för katalogen ".git" med hjälp av detta (eller GIT_DIR miljövariabel) stänger av Databasidentifiering som försöker hitta en katalog med underkatalogen ".git" (vilket är hur databasen och översta nivån i det arbetande trädet upptäcks) och talar om för Git att du befinner dig på den översta nivån i det arbetande trädet. Om du inte befinner sig i toppnivåkatalogen i det arbetande trädet, kan du bör tala om för Git var den översta nivån i det arbetande trädet är, med alternativet --work-tree=<path> (eller GIT_WORK_TREE miljövariabeln)
+
+Om du bara vill köra git som om det startades i <path> använd då git -C <path>.
+
+--work-tree=<sökväg>
+Ställ in sökvägen till det arbetande trädet. Det kan vara en absolut väg eller en sökväg i förhållande till den aktuella arbetskatalogen. Detta kan också styras genom att ställa in GIT_WORK_TREE miljövariabeln och core.worktree-konfigurationen variabel (se core.worktree i git-config[1] för en mer detaljerad diskussion).
+
+--namespace=<sökväg>
+Ange Git-namnområdet. Se gitnamespaces[7] för mer information Detaljer. Motsvarar att ställa in den GIT_NAMESPACE miljön variabel.
+
+--bar
+Behandla databasen som en tom databas. Om GIT_DIR miljön inte är inställd är den inställd på den aktuella arbetsmiljön katalog.
+
+--inga-ersätt-objekt
+Använd inte ersättningsrefs för att ersätta Git-objekt. Detta motsvarar att exportera den GIT_NO_REPLACE_OBJECTS miljövariabeln med valfritt värde. Se git-replace[1] för mer information.
+
+--ingen-lat-apportering
+Hämta inte saknade föremål från löftesgivarens fjärrkontroll på efterfrågan. Användbart tillsammans med git cat-file -e <object> för att Se om objektet är lokalt tillgängligt. Detta motsvarar att ställa in den GIT_NO_LAZY_FETCH miljövariabeln till 1.
+
+--nej-valfria-lås
+Utför inte valfria operationer som kräver lås. Detta är motsvarar att ställa in GIT_OPTIONAL_LOCKS till 0.
+
+--inga-råd
+Inaktivera alla rådtips från att skrivas ut.
+
+--literal-pathspecs
+Behandla pathspecs bokstavligt (dvs. ingen globbing, ingen pathspec magi). Detta motsvarar att ställa in den GIT_LITERAL_PATHSPECS miljön variabel till 1.
+
+--glob-pathspecs
+Lägg till "glob"-magi i alla pathspec. Detta motsvarar inställning den GIT_GLOB_PATHSPECS miljövariabeln till 1. Inaktivera Globbing på enskilda pathspecs kan göras med hjälp av pathspec magi ":(bokstavlig)"
+
+--noglob-pathspecs
+Lägg till "bokstavlig" magi i alla pathspec. Detta motsvarar inställning GIT_NOGLOB_PATHSPECS miljövariabeln till 1. Aktivera Globbing på enskilda pathspecs kan göras med hjälp av pathspec magiska ":(glob)"
+
+--icase-sökvägar
+Lägg till "icase"-magi i alla pathspec. Detta motsvarar inställning Den GIT_ICASE_PATHSPECS miljövariabeln till 1.
+
+--list-cmds=<grupp>[,<grupp>...]
+Lista kommandon efter grupp. Detta är en intern/experimentell och kan ändras eller tas bort i framtiden. Stödd Grupper är: builtins, parseopt (inbyggda kommandon som använder parse-options), utfasad (inaktuell inbyggd), main (alla kommandon i libexec-katalogen), andra (alla andra kommandon i $PATH som har prefixet git-), list-<kategori> (se kategorier i command-list.txt), nohelpers (exkluderar hjälpkommandon), alias och config (hämta kommandolista från konfigurationsvariabeln completion.commands)
+
+--attr-source=<träd-ish>
+Läs gitattributes från <tree-ish> istället för arbetsträdet. Se gitattributes[5]. Detta motsvarar att ställa in GIT_ATTR_SOURCE miljövariabeln.</p>
+    
+</body>
+</html>
