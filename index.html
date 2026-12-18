@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="anslagstavla.css">
     <title>Anslagstavla</title>
 </head>
 <body>
@@ -20,21 +21,47 @@
 <header class="main-header">
         <h1>Anslagstavla</h1>
 
-        <p id="dagens-datum"></p> 
+        
  
 </header>
 
+  <main>
+        <section class="skriv-anslag" aria-labelledby="form-rubrik">
+             <p id="fraga"></p> 
+            <h2 id="form-rubrik">Skriv ett anslag</h2>
+            <form id="anslagsform">
+                <label for="namn">Ditt namn <span>(valfritt)</span></label>
+                <input id="namn" name="namn" type="text" maxlength="60" autocomplete="name" placeholder="Anonym">
+
+                <label for="rubrik">Rubrik</label>
+                <input id="rubrik" name="rubrik" type="text" maxlength="100" required>
+
+                <label for="meddelande">Meddelande</label>
+                <textarea id="meddelande" name="meddelande" rows="5" maxlength="2000" required></textarea>
+
+                <button id="skicka" type="submit">Sätt upp anslag</button>
+            </form>
+            <p id="status" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="anslag-sektion" aria-labelledby="anslag-rubrik">
+            <h2 id="anslag-rubrik">Anslag</h2> <p id="dagens-datum"></p> 
+            <div id="anslag" class="anslag-lista"></div>
+        </section>
+    </main>
 
     <main>
       <div id="column1">
-        <p id="fraga"></p> 
+       
            <img src="IMG_3122.jpeg" alt="Bild på trädgårdsmästaren" class="avatar"> 
           
            <a href="morgon.html" target="_blank" 
-           rel="noopener noreferrer">Morgonrutiner</a><br>
+           rel="noopener noreferrer">1. Morgonrutiner</a><br>
            <a href="larp.html" target="_blank" 
-           rel="noopener noreferrer">Lärprocessen</a><br>
-           <a href="https://www.bing.com/search?q=w3+validering&cvid=7f8f5ba4134b475f957b6d9fb8f676c7&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCTE3NTg2ajBqOagCALACAA&FORM=ANAB01&PC=HCTS" target="_blank" rel="noopener noreferrer">Validering</a>
+           rel="noopener noreferrer">2. Lärprocessen</a><br>
+           <a href="https://www.bing.com/search?q=w3+validering&cvid=7f8f5ba4134b475f957b6d9fb8f676c7&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOdIBCTE3NTg2ajBqOagCALACAA&FORM=ANAB01&PC=HCTS" target="_blank" rel="noopener noreferrer">3. Validering</a><br>
+           <a href="ekonomi.html" target="_blank" rel="noopener noreferrer">4. Ekonomi</a><br>
+           <a href="anslagstavla.html">Öppna anslagstavlan</a><br>
       </div>
 
     
@@ -51,7 +78,7 @@
     </main>
 
     <div id="area">                
-                    <form id="registrering">
+                    <div form ="registrering">
 
                         <input type="text" id="f_namn" placeholder="Förnamn">
                         <input type="text" id="e_namn" placeholder="Efternamn">
@@ -92,9 +119,7 @@
                     PowerShell, GitHub, LocalStorage, Databas- och Server hantering. <br><br>
                     På något längre sikt vill jag knyta kompisar till min 
                     <a href="https://github.com/hienosilta/hienosilta" target="_blank" 
-                    rel="noopener noreferrer"> GitHub Top repositories och Dashboard.</a>
-                                     
-                                        
+                    rel="noopener noreferrer"> GitHub Top repositories och Dashboard.</a>                             
                                      
                     Men först måste jag lära mig att hantera all utrustning. Där även                
                                     <button class="a" onclick="goToIphone()">
@@ -102,12 +127,13 @@
                                      </button>
                     är en del som måste förbättras.</p>
 
-                <br><h3>Regler</h3><br>
-                    <p class="svart"> Reglerna ska vara tillåtande. <br><br>
+
+                <h3>Regler</h3><br>
+                    <p class="svart"> Reglerna ska vara tillåtande. 
                         
                         Tanken är att arbeta i foldern "2_Mallen" på egna datorn och 
                         att synka till ett offentlig förråd i molnet 
-                        hos GitHub.<br><br>
+                        hos GitHub.
 
                     Utöver länk till <button class="a" onclick="goToDagens()">
                                         "Dagens arbetsmoment"
@@ -143,40 +169,8 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <script src="script.js"></script>
+<script src="anslagstavla.js"></script>
 <script src="tiden.js"></script>
 
     
